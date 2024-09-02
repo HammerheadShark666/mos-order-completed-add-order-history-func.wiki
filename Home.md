@@ -19,4 +19,4 @@ The workflow that carries out the CI/CD also executes unit tests on the deployed
 
 ### Code
 
-The code for **mos-order-completed-add-order-history-func** can be found at [code](https://github.com/HammerheadShark666/mos-register-user-func)
+The code for **mos-order-completed-add-order-history-func** can be found at [code](https://github.com/HammerheadShark666/mos-order-completed-add-order-history-func)
